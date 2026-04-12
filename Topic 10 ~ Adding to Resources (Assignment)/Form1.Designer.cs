@@ -1,6 +1,6 @@
 ﻿namespace Topic_10___Adding_to_Resources__Assignment_
 {
-    partial class Form1
+    partial class MainForm
     {
         /// <summary>
         /// Required designer variable.
@@ -28,13 +28,144 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.radcpu = new System.Windows.Forms.RadioButton();
+            this.txtinstructions = new System.Windows.Forms.TextBox();
+            this.radram = new System.Windows.Forms.RadioButton();
+            this.radpowersupply = new System.Windows.Forms.RadioButton();
+            this.radinput = new System.Windows.Forms.RadioButton();
+            this.radoutput = new System.Windows.Forms.RadioButton();
+            this.imgcomponent = new System.Windows.Forms.PictureBox();
+            this.txtinfo = new System.Windows.Forms.TextBox();
+            ((System.ComponentModel.ISupportInitialize)(this.imgcomponent)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // radcpu
+            // 
+            this.radcpu.AutoSize = true;
+            this.radcpu.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radcpu.Location = new System.Drawing.Point(59, 127);
+            this.radcpu.Name = "radcpu";
+            this.radcpu.Size = new System.Drawing.Size(67, 25);
+            this.radcpu.TabIndex = 1;
+            this.radcpu.TabStop = true;
+            this.radcpu.Text = "CPU";
+            this.radcpu.UseVisualStyleBackColor = true;
+            // 
+            // txtinstructions
+            // 
+            this.txtinstructions.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtinstructions.Location = new System.Drawing.Point(34, 34);
+            this.txtinstructions.Name = "txtinstructions";
+            this.txtinstructions.Size = new System.Drawing.Size(503, 29);
+            this.txtinstructions.TabIndex = 2;
+            this.txtinstructions.Text = "Click the following to find more about what is in computers.";
+            // 
+            // radram
+            // 
+            this.radram.AutoSize = true;
+            this.radram.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radram.Location = new System.Drawing.Point(59, 178);
+            this.radram.Name = "radram";
+            this.radram.Size = new System.Drawing.Size(67, 25);
+            this.radram.TabIndex = 3;
+            this.radram.TabStop = true;
+            this.radram.Text = "RAM";
+            this.radram.UseVisualStyleBackColor = true;
+            // 
+            // radpowersupply
+            // 
+            this.radpowersupply.AutoSize = true;
+            this.radpowersupply.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radpowersupply.Location = new System.Drawing.Point(59, 229);
+            this.radpowersupply.Name = "radpowersupply";
+            this.radpowersupply.Size = new System.Drawing.Size(168, 25);
+            this.radpowersupply.TabIndex = 4;
+            this.radpowersupply.TabStop = true;
+            this.radpowersupply.Text = "POWER SUPPLY";
+            this.radpowersupply.UseVisualStyleBackColor = true;
+            // 
+            // radinput
+            // 
+            this.radinput.AutoSize = true;
+            this.radinput.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radinput.Location = new System.Drawing.Point(59, 282);
+            this.radinput.Name = "radinput";
+            this.radinput.Size = new System.Drawing.Size(225, 25);
+            this.radinput.TabIndex = 5;
+            this.radinput.TabStop = true;
+            this.radinput.Text = "INPUT PRERIPHERALS";
+            this.radinput.UseVisualStyleBackColor = true;
+            // 
+            // radoutput
+            // 
+            this.radoutput.AutoSize = true;
+            this.radoutput.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radoutput.Location = new System.Drawing.Point(59, 331);
+            this.radoutput.Name = "radoutput";
+            this.radoutput.Size = new System.Drawing.Size(245, 25);
+            this.radoutput.TabIndex = 6;
+            this.radoutput.TabStop = true;
+            this.radoutput.Text = "OUTPUT PRERIPHERALS";
+            this.radoutput.UseVisualStyleBackColor = true;
+            // 
+            // imgcomponent
+            // 
+            this.imgcomponent.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.imgcomponent.Location = new System.Drawing.Point(389, 127);
+            this.imgcomponent.Name = "imgcomponent";
+            this.imgcomponent.Size = new System.Drawing.Size(363, 167);
+            this.imgcomponent.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.imgcomponent.TabIndex = 0;
+            this.imgcomponent.TabStop = false;
+            this.imgcomponent.Visible = false;
+            // 
+            // txtinfo
+            // 
+            this.txtinfo.BackColor = System.Drawing.Color.Black;
+            this.txtinfo.Cursor = System.Windows.Forms.Cursors.Default;
+            this.txtinfo.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtinfo.Location = new System.Drawing.Point(389, 300);
+            this.txtinfo.Multiline = true;
+            this.txtinfo.Name = "txtinfo";
+            this.txtinfo.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtinfo.Size = new System.Drawing.Size(363, 56);
+            this.txtinfo.TabIndex = 7;
+            this.txtinfo.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.txtinfo.Visible = false;
+            // 
+            // MainForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            this.BackgroundImage = global::Topic_10___Adding_to_Resources__Assignment_.Properties.Resources.Neon_Cyberpunk_Backdrop;
+            this.ClientSize = new System.Drawing.Size(800, 419);
+            this.Controls.Add(this.txtinfo);
+            this.Controls.Add(this.imgcomponent);
+            this.Controls.Add(this.radoutput);
+            this.Controls.Add(this.radinput);
+            this.Controls.Add(this.radpowersupply);
+            this.Controls.Add(this.radram);
+            this.Controls.Add(this.txtinstructions);
+            this.Controls.Add(this.radcpu);
+            this.Name = "MainForm";
+            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Show;
+            this.Text = "Components of Computers";
+            ((System.ComponentModel.ISupportInitialize)(this.imgcomponent)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
+
+        private System.Windows.Forms.RadioButton radcpu;
+        private System.Windows.Forms.TextBox txtinstructions;
+        private System.Windows.Forms.RadioButton radram;
+        private System.Windows.Forms.RadioButton radpowersupply;
+        private System.Windows.Forms.RadioButton radinput;
+        private System.Windows.Forms.RadioButton radoutput;
+        private System.Windows.Forms.PictureBox imgcomponent;
+        private System.Windows.Forms.TextBox txtinfo;
     }
 }
 
