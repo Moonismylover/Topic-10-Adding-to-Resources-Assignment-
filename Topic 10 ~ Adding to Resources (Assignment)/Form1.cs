@@ -34,9 +34,10 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 txtinfo.ForeColor = Color.White;
                 txtinfo.Visible = true;
                 txtinfo.Text = "The CPU (Central Processing Unit) is the brain of the computer. It processes instructions and performs calculations to execute tasks.";
+                imgcomponent.BackColor = Color.DarkViolet;
                 imgcomponent.Visible = true;
                 imgcomponent.Image = Properties.Resources.CPU;
-                imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
+                imgcomponent.SizeMode = PictureBoxSizeMode.CenterImage;
             }
         }
 
@@ -48,9 +49,10 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 txtinfo.ForeColor = Color.White;
                 txtinfo.Visible = true;
                 txtinfo.Text = "RAM (Random Access Memory) is a type of computer memory that temporarily stores data and instructions that the CPU needs while performing tasks. It allows for quick access to data, improving overall system performance.";
+                imgcomponent.BackColor = Color.Fuchsia;
                 imgcomponent.Visible = true;
                 imgcomponent.Image = Properties.Resources.RAM;
-                imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
+                imgcomponent.SizeMode = PictureBoxSizeMode.StretchImage;
             }
           
         }
@@ -63,9 +65,10 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 txtinfo.ForeColor = Color.White;
                 txtinfo.Visible = true;
                 txtinfo.Text = "The Power Supply Unit (PSU) is responsible for converting electrical power from an outlet into usable power for the computer's components. It provides the necessary voltage and current to ensure the proper functioning of the system.";
+                imgcomponent.BackColor = Color.DarkMagenta;
                 imgcomponent.Visible = true;
                 imgcomponent.Image = Properties.Resources.Power_Supply;
-                imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
+                imgcomponent.SizeMode = PictureBoxSizeMode.StretchImage;
             }
         }
 
@@ -82,14 +85,16 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 {
                     txtinfo.BackColor = Color.Pink;
                     txtinfo.ForeColor = Color.Black;
+                    imgcomponent.BackColor = Color.Pink;
                     imgcomponent.Visible = true;
                     imgcomponent.Image = Properties.Resources.Keyboard;
-                    imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
+                    imgcomponent.SizeMode = PictureBoxSizeMode.StretchImage;
                 }
                 else 
                 {
                     txtinfo.BackColor = Color.DeepSkyBlue;
                     txtinfo.ForeColor = Color.White;
+                    imgcomponent.BackColor = Color.DeepSkyBlue;
                     imgcomponent.Visible = true;
                     imgcomponent.Image = Properties.Resources.Mouse;
                     imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
@@ -109,6 +114,7 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 {
                     txtinfo.BackColor = Color.SlateBlue;
                     txtinfo.ForeColor = Color.White;
+                    imgcomponent.BackColor = Color.SlateBlue;
                     imgcomponent.Visible = true;
                     imgcomponent.Image = Properties.Resources.Headphones;
                     imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
@@ -117,10 +123,11 @@ namespace Topic_10___Adding_to_Resources__Assignment_
                 {
                     txtinfo.BackColor = Color.Crimson;
                     txtinfo.ForeColor = Color.White;
+                    imgcomponent.BackColor = Color.Crimson;
                     imgcomponent.Visible = true;
                     imgcomponent.Image = Properties.Resources.Monitor;
                     imgcomponent.SizeMode = PictureBoxSizeMode.Zoom;
-                }
+                }   
             }
         }
   
