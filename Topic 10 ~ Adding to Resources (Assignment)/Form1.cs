@@ -79,18 +79,18 @@ namespace Topic_10___Adding_to_Resources__Assignment_
         {
             radoutput.Checked = true;
             if (radoutput.Checked)
-          {
+            {
                 txtinstruction.Text = "Output devices are peripherals that receive data from the computer and present it to the user. Examples include monitors, printers, and speakers.";
                 randomnumber = generator.Next(1, 2);
                 if (randomnumber == 1)
                 {
-                    imgcomponet.Image = Properties.Resources.Headphones;
+                    imgcomponent.Image = Properties.Resources.Headphones;
                 }
                 else if (randomnumber == 2)
                 {
-                    img.component.Image = Properties.Resources.Monitor;
+                    imgcomponent.Image = Properties.Resources.Monitor;
                 }
-                     
+            }
         }
   
     }
