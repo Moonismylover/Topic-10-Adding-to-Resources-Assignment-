@@ -110,7 +110,6 @@
             this.imgcomponent.Location = new System.Drawing.Point(389, 127);
             this.imgcomponent.Name = "imgcomponent";
             this.imgcomponent.Size = new System.Drawing.Size(363, 167);
-            this.imgcomponent.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.imgcomponent.TabIndex = 0;
             this.imgcomponent.TabStop = false;
             this.imgcomponent.Visible = false;
@@ -120,6 +119,7 @@
             this.txtinfo.BackColor = System.Drawing.Color.Black;
             this.txtinfo.Cursor = System.Windows.Forms.Cursors.Default;
             this.txtinfo.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtinfo.ForeColor = System.Drawing.SystemColors.Info;
             this.txtinfo.Location = new System.Drawing.Point(389, 300);
             this.txtinfo.Multiline = true;
             this.txtinfo.Name = "txtinfo";
@@ -141,7 +141,6 @@
             this.txtinstruction.TabIndex = 8;
             this.txtinstruction.Text = "Click the following to explore more about what is in computers!";
             this.txtinstruction.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtinstruction.Visible = false;
             this.txtinstruction.TextChanged += new System.EventHandler(this.txtinstruction_TextChanged);
             // 
             // MainForm
