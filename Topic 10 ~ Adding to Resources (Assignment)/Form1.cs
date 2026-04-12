@@ -31,6 +31,8 @@ namespace Topic_10___Adding_to_Resources__Assignment_
             radcpu.Checked = true;
             if (radcpu.Checked)
             {
+                txtinfo.BackColor = Color.Thistle;
+                txtinfo.ForeColor = Color.White;
                 txtinfo.Visible = true;
                 txtinfo.Text = "The CPU (Central Processing Unit) is the brain of the computer. It processes instructions and performs calculations to execute tasks.";
                 imgcomponent.Visible = true;

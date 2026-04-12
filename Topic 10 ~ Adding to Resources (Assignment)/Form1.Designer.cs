@@ -123,6 +123,7 @@
             this.txtinfo.Location = new System.Drawing.Point(389, 300);
             this.txtinfo.Multiline = true;
             this.txtinfo.Name = "txtinfo";
+            this.txtinfo.ReadOnly = true;
             this.txtinfo.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.txtinfo.Size = new System.Drawing.Size(363, 56);
             this.txtinfo.TabIndex = 7;
@@ -132,10 +133,12 @@
             // txtinstruction
             // 
             this.txtinstruction.BackColor = System.Drawing.Color.Black;
+            this.txtinstruction.Cursor = System.Windows.Forms.Cursors.Default;
             this.txtinstruction.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtinstruction.ForeColor = System.Drawing.SystemColors.Info;
             this.txtinstruction.Location = new System.Drawing.Point(59, 49);
             this.txtinstruction.Name = "txtinstruction";
+            this.txtinstruction.ReadOnly = true;
             this.txtinstruction.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.txtinstruction.Size = new System.Drawing.Size(693, 29);
             this.txtinstruction.TabIndex = 8;
