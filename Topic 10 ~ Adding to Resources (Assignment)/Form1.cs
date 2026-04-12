@@ -12,12 +12,13 @@ namespace Topic_10___Adding_to_Resources__Assignment_
 {
     public partial class MainForm : Form
     {
+
+        Random generator = new Random();
+        int randomnumber;
+
         public MainForm()
         {
             InitializeComponent();
-
-            Random generator = new Random();
-            int randomnumber;
         }
 
         private void txtinstruction_TextChanged(object sender, EventArgs e)
@@ -63,13 +64,33 @@ namespace Topic_10___Adding_to_Resources__Assignment_
             {
                 txtinstruction.Text = "Input devices are peripherals that allow users to interact with the computer and provide data or commands. Examples include keyboards, mice, and touchscreens.";
                 randomnumber = generator.Next(1, 2);
-                if (NumericUpDown )
+                if (randomnumber == 1)
+                {
+                    imgcomponent.Image = Properties.Resources.Keyboard;
+                }
+                else if (randomnumber == 2)
+                {
+                    imgcomponent.Image = Properties.Resources.Mouse;
+                }
             }
         }
 
         private void radoutput_CheckedChanged(object sender, EventArgs e)
         {
-
+            radoutput.Checked = true;
+            if (radoutput.Checked)
+          {
+                txtinstruction.Text = "Output devices are peripherals that receive data from the computer and present it to the user. Examples include monitors, printers, and speakers.";
+                randomnumber = generator.Next(1, 2);
+                if (randomnumber == 1)
+                {
+                    imgcomponet.Image = Properties.Resources.Headphones;
+                }
+                else if (randomnumber == 2)
+                {
+                    img.component.Image = Properties.Resources.Monitor;
+                }
+                     
         }
   
     }
